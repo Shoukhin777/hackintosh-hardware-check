@@ -1,0 +1,13 @@
+# Hackintosh Hardware Check
+
+> Will this PC run macOS? Reads the parts of a PC and says for each one whether it works, up to which macOS version, and which driver it needs.
+
+- README.md
+- check.py
+- parts.py
+- tool.py
+- example.txt
+- test_tool.py
+
+Limits: It knows the parts in parts.py and says "not sure" about all others. High-end desktop and server processors are not judged. It looks at chip numbers, so it cannot see a bad BIOS or how a laptop is wired.
+It reads the files you name and writes only the outputs you ask for. It uses no network.

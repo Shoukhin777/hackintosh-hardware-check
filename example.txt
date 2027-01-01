@@ -1,0 +1,7 @@
+CPU: Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz
+Laptop: no
+VGA compatible controller [0300]: Intel UHD Graphics 630 [8086:9bc8]
+VGA compatible controller [0300]: AMD Radeon RX 6600 [1002:73ff]
+Ethernet controller [0200]: Realtek RTL8125 2.5GbE [10ec:8125]
+Network controller [0280]: Intel Wi-Fi 6 AX200 [8086:2723]
+Audio device [0403]: Intel Comet Lake PCH-V cAVS [8086:a3f0]
